@@ -1,4 +1,6 @@
-CSC3300 Programming Language: R
+# CSC3300 Programming Language: R
+
+
 Adrian Cardona 
 Erick Guerrero
 Omar Garcia 
