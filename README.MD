@@ -3,4 +3,4 @@
 Adrian Cardona 
 Erick Guerrero
 Omar Garcia 
-Anikait Voshwanathan
+Anikait Vishwanathan
